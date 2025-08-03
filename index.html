@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciberpollo: Cifrado de Mensajes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ciberpollo - Cifrado de Mensajes</h1>
+  <div class="container">
+    <label for="option">Selecciona una opción:</label>
+    <select id="option">
+      <option value="cesar-encrypt">Cifrado César</option>
+      <option value="cesar-decrypt">Descifrado César</option>
+      <option value="vigenere-encrypt">Cifrado Vigenère</option>
+      <option value="vigenere-decrypt">Descifrado Vigenère</option>
+    </select>
+
+    <label for="message">Mensaje:</label>
+    <textarea id="message" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+    <label for="key">Clave:</label>
+    <input id="key" placeholder="Clave (número para César, texto para Vigenère)">
+
+    <button id="process">Procesar</button>
+
+    <pre id="output"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
